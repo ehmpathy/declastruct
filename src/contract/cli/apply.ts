@@ -9,13 +9,13 @@ import { LogLevel, type LogMethods } from 'sdk-logs';
 import { genBottleneck } from 'with-bottleneck';
 
 // register tsconfig paths for dynamic imports of wish files
-import '@src/infra/registerTsconfigPaths';
+import '@/src/infra/registerTsconfigPaths';
 
-import type { ContextDeclastructCli } from '@src/domain.objects/ContextDeclastructCli';
-import type { DeclaredResource } from '@src/domain.objects/DeclaredResource';
-import { DeclastructPlan } from '@src/domain.objects/DeclastructPlan';
-import { applyChanges } from '@src/domain.operations/apply/applyChanges';
-import { initializeProviders } from '@src/infra/initializeProviders';
+import type { ContextDeclastructCli } from '@/src/domain.objects/ContextDeclastructCli';
+import type { DeclaredResource } from '@/src/domain.objects/DeclaredResource';
+import { DeclastructPlan } from '@/src/domain.objects/DeclastructPlan';
+import { applyChanges } from '@/src/domain.operations/apply/applyChanges';
+import { initializeProviders } from '@/src/infra/initializeProviders';
 
 /**
  * .what = cli-friendly log methods that output plain strings

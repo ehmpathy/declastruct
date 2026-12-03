@@ -4,7 +4,7 @@ import { mkdir, readFile } from 'fs/promises';
 import { resolve } from 'path';
 import { getUuid } from 'uuid-fns';
 
-import { DeclastructPlan } from '@src/domain.objects/DeclastructPlan';
+import { DeclastructPlan } from '@/src/domain.objects/DeclastructPlan';
 
 /**
  * .what = executes CLI command and captures stdout/stderr

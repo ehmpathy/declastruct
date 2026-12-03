@@ -1,6 +1,6 @@
 import { DomainEntity, getUniqueIdentifierSlug } from 'domain-objects';
 
-import { DeclastructChangeAction } from '@src/domain.objects/DeclastructChange';
+import { DeclastructChangeAction } from '@/src/domain.objects/DeclastructChange';
 
 import { computeChange } from './computeChange';
 
@@ -149,8 +149,8 @@ describe('computeChange', () => {
       id: 'db-id-123',
       exid: 'meta-test-1',
       name: 'Same Name',
-      createdAt: '2024-01-01T00:00:00Z',
-      updatedAt: '2024-01-02T00:00:00Z',
+      createdAt: '2024-01-01',
+      updatedAt: '2024-01-02',
     });
 
     const change = computeChange({
@@ -172,8 +172,8 @@ describe('computeChange', () => {
       id: 'db-id-456',
       exid: 'diff-test-1',
       name: 'Old Name',
-      createdAt: '2024-01-01T00:00:00Z',
-      updatedAt: '2024-01-02T00:00:00Z',
+      createdAt: '2024-01-01',
+      updatedAt: '2024-01-02',
     });
 
     const change = computeChange({
@@ -203,8 +203,8 @@ describe('computeChange', () => {
       uuid: 'uuid-abc-123',
       exid: 'meta-diff-1',
       name: 'Same Name',
-      createdAt: '2024-01-01T00:00:00Z',
-      updatedAt: '2024-01-03T00:00:00Z',
+      createdAt: '2024-01-01',
+      updatedAt: '2024-01-03',
     });
 
     const change = computeChange({
@@ -228,8 +228,8 @@ describe('computeChange', () => {
       uuid: 'uuid-xyz-999',
       exid: 'omit-readonly-1',
       name: 'Old Name',
-      createdAt: '2024-01-01T00:00:00Z',
-      updatedAt: '2024-01-03T00:00:00Z',
+      createdAt: '2024-01-01',
+      updatedAt: '2024-01-03',
     });
 
     const change = computeChange({
@@ -280,7 +280,7 @@ describe('computeChange', () => {
       id: 'db-id-destroy',
       exid: 'destroy-readonly-1',
       name: 'Old Resource',
-      createdAt: '2024-01-01T00:00:00Z',
+      createdAt: '2024-01-01',
     });
 
     const change = computeChange({

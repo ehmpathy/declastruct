@@ -2,18 +2,18 @@ import { type DomainEntity, getUniqueIdentifierSlug } from 'domain-objects';
 import { UnexpectedCodePathError } from 'helpful-errors';
 import type { ContextLogTrail } from 'sdk-logs';
 
-import type { ContextDeclastruct } from '@src/domain.objects/ContextDeclastruct';
-import type { ContextDeclastructCli } from '@src/domain.objects/ContextDeclastructCli';
+import type { ContextDeclastruct } from '@/src/domain.objects/ContextDeclastruct';
+import type { ContextDeclastructCli } from '@/src/domain.objects/ContextDeclastructCli';
 import {
   type DeclastructChange,
   DeclastructChangeAction,
-} from '@src/domain.objects/DeclastructChange';
-import type { DeclastructPlan } from '@src/domain.objects/DeclastructPlan';
-import type { DeclastructProvider } from '@src/domain.objects/DeclastructProvider';
-import { planChanges } from '@src/domain.operations/plan/planChanges';
-import { assertPlanStillValid } from '@src/domain.operations/plan/validate';
-import { colorizeAction } from '@src/infra/colorizeAction';
-import { withSpinner } from '@src/infra/withSpinner';
+} from '@/src/domain.objects/DeclastructChange';
+import type { DeclastructPlan } from '@/src/domain.objects/DeclastructPlan';
+import type { DeclastructProvider } from '@/src/domain.objects/DeclastructProvider';
+import { planChanges } from '@/src/domain.operations/plan/planChanges';
+import { assertPlanStillValid } from '@/src/domain.operations/plan/validate';
+import { colorizeAction } from '@/src/infra/colorizeAction';
+import { withSpinner } from '@/src/infra/withSpinner';
 
 import { applyChange } from './applyChange';
 

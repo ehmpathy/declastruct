@@ -1,4 +1,4 @@
-import type { DeclastructProvider } from '@src/domain.objects/DeclastructProvider';
+import type { DeclastructProvider } from '@/src/domain.objects/DeclastructProvider';
 
 /**
  * .what = initializes all providers via their beforeAll hooks

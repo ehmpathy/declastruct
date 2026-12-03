@@ -6,20 +6,20 @@ import {
 import { UnexpectedCodePathError } from 'helpful-errors';
 import type { ContextLogTrail } from 'sdk-logs';
 
-import type { ContextDeclastruct } from '@src/domain.objects/ContextDeclastruct';
-import type { ContextDeclastructCli } from '@src/domain.objects/ContextDeclastructCli';
-import { DeclastructChangeAction } from '@src/domain.objects/DeclastructChange';
-import { DeclastructPlan } from '@src/domain.objects/DeclastructPlan';
-import type { DeclastructProvider } from '@src/domain.objects/DeclastructProvider';
+import type { ContextDeclastruct } from '@/src/domain.objects/ContextDeclastruct';
+import type { ContextDeclastructCli } from '@/src/domain.objects/ContextDeclastructCli';
+import { DeclastructChangeAction } from '@/src/domain.objects/DeclastructChange';
+import { DeclastructPlan } from '@/src/domain.objects/DeclastructPlan';
+import type { DeclastructProvider } from '@/src/domain.objects/DeclastructProvider';
 import {
   DeclastructSnapshot,
   DeclastructSnapshotEntry,
-} from '@src/domain.objects/DeclastructSnapshot';
-import { isMarkedForDeletion } from '@src/domain.operations/del/del';
-import { asIndentedLines } from '@src/infra/asIndentedLines';
-import { asIsoTimestamp } from '@src/infra/asIsoTimestamp';
-import { colorizeAction } from '@src/infra/colorizeAction';
-import { withSpinner } from '@src/infra/withSpinner';
+} from '@/src/domain.objects/DeclastructSnapshot';
+import { isMarkedForDeletion } from '@/src/domain.operations/del/del';
+import { asIndentedLines } from '@/src/infra/asIndentedLines';
+import { asIsoTimestamp } from '@/src/infra/asIsoTimestamp';
+import { colorizeAction } from '@/src/infra/colorizeAction';
+import { withSpinner } from '@/src/infra/withSpinner';
 
 import { computeChange } from './computeChange';
 import { getDaoByResource } from './getDaoByResource';

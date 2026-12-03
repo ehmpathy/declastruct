@@ -1,4 +1,4 @@
-import { DeclastructChangeAction } from '@src/domain.objects/DeclastructChange';
+import { DeclastructChangeAction } from '@/src/domain.objects/DeclastructChange';
 
 /**
  * .what = dynamically imports chalk (ESM-only in v5+)
