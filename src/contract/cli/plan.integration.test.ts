@@ -4,8 +4,8 @@ import { BadRequestError } from 'helpful-errors';
 import { basename, resolve } from 'path';
 import { getUuid } from 'uuid-fns';
 
-import { DeclastructPlan } from '@src/domain.objects/DeclastructPlan';
-import { DeclastructSnapshot } from '@src/domain.objects/DeclastructSnapshot';
+import { DeclastructPlan } from '@/src/domain.objects/DeclastructPlan';
+import { DeclastructSnapshot } from '@/src/domain.objects/DeclastructSnapshot';
 
 import { executeApplyCommand } from './apply';
 import { executePlanCommand } from './plan';

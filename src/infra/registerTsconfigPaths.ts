@@ -36,7 +36,7 @@ const loadTsconfig = (
 
 /**
  * .what = registers tsconfig paths if available
- * .why = enables @src/ and other aliases to resolve in dynamic imports
+ * .why = lets dynamic imports find modules via tsconfig path aliases (e.g., @/src/)
  */
 export const registerTsconfigPaths = (): void => {
   const cwd = process.cwd();

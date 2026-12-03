@@ -5,9 +5,9 @@ import { genBottleneck } from 'with-bottleneck';
 import {
   demoProvider,
   genSampleDemoResource,
-} from '@src/.test/assets/providers/demo.provider';
-import { DeclastructChangeAction } from '@src/domain.objects/DeclastructChange';
-import { del } from '@src/domain.operations/del/del';
+} from '@/src/.test/assets/providers/demo.provider';
+import { DeclastructChangeAction } from '@/src/domain.objects/DeclastructChange';
+import { del } from '@/src/domain.operations/del/del';
 
 import { planChanges } from './planChanges';
 

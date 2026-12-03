@@ -9,15 +9,15 @@ import { LogLevel, type LogMethods } from 'sdk-logs';
 import { genBottleneck } from 'with-bottleneck';
 
 // register tsconfig paths for dynamic imports of wish files
-import '@src/infra/registerTsconfigPaths';
+import '@/src/infra/registerTsconfigPaths';
 
-import type { ContextDeclastructCli } from '@src/domain.objects/ContextDeclastructCli';
-import type { DeclaredResource } from '@src/domain.objects/DeclaredResource';
-import { planChanges } from '@src/domain.operations/plan/planChanges';
+import type { ContextDeclastructCli } from '@/src/domain.objects/ContextDeclastructCli';
+import type { DeclaredResource } from '@/src/domain.objects/DeclaredResource';
+import { planChanges } from '@/src/domain.operations/plan/planChanges';
 import {
   finalizeProviders,
   initializeProviders,
-} from '@src/infra/initializeProviders';
+} from '@/src/infra/initializeProviders';
 
 import { asApplyCommandFromArgv } from './asApplyCommandFromArgv';
 
